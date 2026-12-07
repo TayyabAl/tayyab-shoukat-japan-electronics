@@ -2,9 +2,9 @@
 
 Prepared and owned by **Tayyab Shoukat**.
 
-This repository is a first-person, evidence-based record of my work at **Japan Electronics** (Islamabad, Pakistan) from **11 May 2026 to 24 October 2026**. It has two parts:
+This repository is a first-person, evidence-based record of my work at **Japan Electronics** (Islamabad, Pakistan) in Business Intelligence, in two periods: **3 August 2021 – February 2025** and **11 May 2026 – 24 October 2026**. It has two parts:
 
-1. **Professional contributions:** the business intelligence, planning and reporting work I carried out during this period.
+1. **Professional contributions:** the business intelligence, planning and reporting work I carried out during these periods.
 2. **Employee experience:** my own account of my employment. It is clearly labelled so readers can tell documented facts from personal recollection and from matters that are disputed or still awaiting evidence.
 
 Git provides a dated revision history, subject to repository and platform controls.
@@ -19,7 +19,7 @@ This wording describes the scope of the work I did. It is **not** a claim about 
 
 **Official designation:** Not independently confirmed through an appointment letter.
 
-**Period covered:** 11 May 2026 – 24 October 2026 only.
+**Periods covered:** 3 August 2021 – February 2025 and 11 May 2026 – 24 October 2026. The employee experience part covers the second period only.
 
 ---
 

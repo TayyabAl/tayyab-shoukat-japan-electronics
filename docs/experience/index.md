@@ -23,6 +23,7 @@ People are referred to by role, not by name. Private correspondence is summarise
 
 | Date | Event | Label |
 | --- | --- | --- |
+| 3 August 2021 – February 2025 | My first period at Japan Electronics (Business Intelligence) | My recollection; awaiting documentary verification |
 | 11 May 2026 | I rejoined Japan Electronics | My recollection; awaiting documentary verification |
 | 24 October 2026 | My employment ended | My recollection; disputed (circumstances); awaiting documentary verification |
 | 12 November 2026 | The company responded in writing, after the employment period | Company's written response; awaiting documentary verification |

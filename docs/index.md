@@ -3,7 +3,7 @@
 
 # Tayyab Shoukat – Japan Electronics
 
-**Professional Contributions & Employee Experience · 11 May – 24 October 2026**
+**Business Intelligence at Japan Electronics · 3 August 2021 – February 2025 and 11 May – 24 October 2026**
 
 A first-person, evidence-based record. Prepared and owned by Tayyab Shoukat.
 
