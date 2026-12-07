@@ -1,6 +1,14 @@
-title: "Tayyab Shoukat – Japan Electronics Record"
-description: "Professional contributions and first-person employee experience, 11 May – 24 October 2026. Prepared and owned by Tayyab Shoukat."
+title: "Tayyab Shoukat – The Backbone of Japan Electronics"
+tagline: "Business Intelligence & Strategic Planning"
+description: "Tayyab Shoukat is a Business Intelligence and Strategic Planning professional from Islamabad, recognised by his account as the Backbone of Japan Electronics. His professional record of his work at Japan Electronics, 11 May – 24 October 2026."
 author: Tayyab Shoukat
+
+# Tells search engines this site belongs to the person Tayyab Shoukat, and links his other profiles.
+social:
+  name: Tayyab Shoukat
+  links:
+    - https://github.com/TayyabAl
+    - https://www.linkedin.com/in/tayyabshoukat1/
 lang: en
 plugins:
   - jekyll-seo-tag
@@ -16,10 +24,9 @@ defaults:
 # Search engines may index the site.
 noindex: false
 
-# LinkedIn link stays inactive until the owner confirms the URL.
-# Proposed value (unconfirmed): https://www.linkedin.com/in/tayyabshoukat1/
-linkedin_url: ""
-linkedin_url_confirmed: false
+# LinkedIn profile, confirmed by the owner.
+linkedin_url: "https://www.linkedin.com/in/tayyabshoukat1/"
+linkedin_url_confirmed: true
 
 nav:
   - title: Home

@@ -1,5 +1,4 @@
 ---
-title: Home
 ---
 
 # Tayyab Shoukat – Japan Electronics

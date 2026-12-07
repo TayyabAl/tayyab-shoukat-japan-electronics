@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   {% if site.noindex %}<meta name="robots" content="noindex">{% endif %}
   {% seo %}
+  {%- if page.url == '/' %}
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Tayyab Shoukat","url":"{{ '/' | absolute_url }}","description":"Business Intelligence and Strategic Planning professional based in Islamabad, Pakistan; recognised, by his account, as the Backbone of Japan Electronics.","homeLocation":{"@type":"Place","name":"Islamabad, Pakistan"},"knowsAbout":["Business Intelligence","Strategic Planning","Business Planning","Sales Target Intelligence","Performance Analytics","Management Insights","Digital Tool Development"],"sameAs":["https://github.com/TayyabAl"{% if site.linkedin_url_confirmed and site.linkedin_url != "" %},"{{ site.linkedin_url }}"{% endif %}]}
+  </script>
+  {%- endif %}
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 </head>
 {%- assign is_home = false -%}{%- if page.url == '/' -%}{%- assign is_home = true -%}{%- endif -%}
@@ -35,9 +40,11 @@
         <span class="sf-title">The Story Behind the Backbone</span>
         <span class="sf-sub">The Man Behind the Insights: A Story of Loyalty, Intelligence, Leadership and an Unfinished Journey</span>
       </a>
-      <div id="li-home" class="proposed" data-note="Proposed: URL awaiting owner confirmation">
-        <p class="li-row">{% if site.linkedin_url_confirmed and site.linkedin_url != "" %}<a class="li-link" href="{{ site.linkedin_url }}" rel="me noopener noreferrer" target="_blank">LinkedIn — Tayyab Shoukat<span class="sr"> (opens in a new tab)</span></a>{% else %}<span class="li-pending">LinkedIn — Tayyab Shoukat</span>{% endif %}</p>
+      {%- if site.linkedin_url_confirmed and site.linkedin_url != "" %}
+      <div id="li-home">
+        <p class="li-row"><a class="li-link" href="{{ site.linkedin_url }}" rel="me noopener noreferrer" target="_blank">LinkedIn — Tayyab Shoukat<span class="sr"> (opens in a new tab)</span></a></p>
       </div>
+      {%- endif %}
       {%- endif %}
     </main>
   </div>
@@ -47,7 +54,9 @@
       <span>Prepared and owned by Tayyab Shoukat. © 2026. All rights reserved.</span>
       <a href="{{ '/company-response.html' | relative_url }}">Company's right of reply</a>
       <a href="{{ '/methodology.html' | relative_url }}">Editorial &amp; privacy policy</a>
-      <span class="proposed inline" data-note="Proposed: URL awaiting confirmation">{% if site.linkedin_url_confirmed and site.linkedin_url != "" %}<a class="li-link" href="{{ site.linkedin_url }}" rel="me noopener noreferrer" target="_blank">LinkedIn — Tayyab Shoukat<span class="sr"> (opens in a new tab)</span></a>{% else %}<span class="li-pending">LinkedIn — Tayyab Shoukat</span>{% endif %}</span>
+      {%- if site.linkedin_url_confirmed and site.linkedin_url != "" %}
+      <a class="li-link" href="{{ site.linkedin_url }}" rel="me noopener noreferrer" target="_blank">LinkedIn — Tayyab Shoukat<span class="sr"> (opens in a new tab)</span></a>
+      {%- endif %}
     </div>
   </footer>
   <script src="{{ '/assets/js/labels.js' | relative_url }}"></script>
