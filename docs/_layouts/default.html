@@ -34,6 +34,9 @@
     <aside class="margin-note" aria-label="On this page"><strong>On this page</strong></aside>
     {%- endunless %}
     <main id="main" class="content">
+      {%- if is_home %}
+      <a id="hero-tag" class="hero-tag" href="{{ '/story/' | relative_url }}">The Backbone of Japan Electronics</a>
+      {%- endif %}
       {{ content }}
       {%- if is_home %}
       <a id="story-feature" class="story-feature" href="{{ '/story/' | relative_url }}">

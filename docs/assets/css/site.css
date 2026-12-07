@@ -210,3 +210,123 @@ h2 .labels,h3 .labels{display:block;margin-top:.45rem}
 .flow .arr{border:0;background:none;padding:0;color:var(--ink-2);font-size:.9rem}
 @media (max-width:760px){.flow{flex-direction:column;align-items:flex-start;gap:.15rem}.flow .arr{padding-left:1rem;transform:rotate(90deg)}}
 @media print{.flow li{border-color:#888}}
+
+/* ==== Executive theme: dark navy header, hero and title bands; brass details. Presentation only. ==== */
+:root{--night:#0F1B33;--night-2:#1A2A4D;--brass:#D2AE68;--brass-deep:#8C6A27;--on-night:#F4F1EA;--on-night-2:#B9C3D6}
+body{background:#F5F4F0}
+.site-header{background:var(--night);border-bottom:1px solid #24345A}
+.brand{color:#fff}
+.brand small{color:var(--on-night-2)}
+.nav a{color:var(--on-night-2)}
+.nav a:hover,.nav a[aria-current="page"]{color:#fff}
+.nav a[aria-current="page"]{border-bottom-color:var(--brass)}
+.menu-btn{color:#fff;border-color:#3A4C74}
+.menu-btn[aria-expanded="true"]{background:var(--night-2)}
+@media (max-width:760px){
+  .nav ul{border-top-color:#24345A}
+  .nav a{border-bottom-color:#24345A}
+  .nav a[aria-current="page"]{border-bottom-color:#24345A;box-shadow:inset 3px 0 0 var(--brass)}
+}
+
+/* full-width bands built from the page's own heading */
+.hero,.band{background:var(--night);color:var(--on-night);border-bottom:3px solid var(--brass)}
+.hero-in,.band-in{max-width:72rem;margin:0 auto;padding:3.2rem 1.5rem 3rem}
+.band-in{padding:2.4rem 1.5rem 2.2rem}
+.hero h1,.band h1{color:#fff;margin:0;font:600 clamp(2.3rem,1.5rem + 3.4vw,3.9rem)/1.06 var(--serif);letter-spacing:-.02em;max-width:18ch}
+.band h1{font-size:clamp(1.9rem,1.3rem + 2.4vw,3rem)}
+.band-sub{margin:.9rem 0 0;font:italic 400 1.1rem/1.5 var(--serif);color:var(--on-night-2);max-width:52ch}
+.band-sub em{font-style:inherit}
+.hero-tag{display:inline-block;margin:1.1rem 0 0;font:italic 500 clamp(1.2rem,1rem + 1vw,1.55rem)/1.3 var(--serif);color:var(--brass);text-decoration:none;border-bottom:1px solid rgba(210,174,104,.45);padding-bottom:.15rem}
+.hero-tag:hover{border-bottom-color:var(--brass)}
+.hero .hero-meta{margin:1.6rem 0 0;padding-top:1.2rem;border-top:1px solid #2B3C63;max-width:40rem}
+.hero .hero-meta strong{font:500 .95rem/1.5 var(--sans);color:var(--on-night-2)}
+.hero .hero-intro{margin:.6rem 0 0;font:400 1.15rem/1.55 var(--serif);color:var(--on-night);max-width:44ch}
+.hero #li-home{margin:1.5rem 0 0}
+.hero .li-link{display:inline-flex;align-items:center;gap:.5rem;color:var(--night);background:var(--brass);text-decoration:none;font:600 .9rem/1 var(--sans);padding:.8rem 1.1rem;border-radius:6px}
+.hero .li-link:hover{background:#E0C083}
+.hero :focus-visible,.band :focus-visible,.site-header :focus-visible{outline-color:var(--brass)}
+.home .page{padding-top:2.2rem}
+
+/* home: story card and section list */
+.story-feature{background:#fff;color:var(--ink);border:1px solid var(--rule);border-left:4px solid var(--brass-deep);border-radius:8px;margin-top:0}
+.story-feature .sf-title{color:var(--night)}
+.story-feature .sf-sub{color:var(--ink-2)}
+.story-feature::after{border-color:var(--brass-deep)}
+.story-feature:hover{background:#FFFCF5}
+.home .content > ul{border:1px solid var(--rule);border-radius:8px;background:#fff;overflow:hidden}
+.home .content > ul li:last-child{border-bottom:0}
+.home .content > ul a{padding:1.25rem 1.2rem}
+.home .content > ul a:hover{background:#FAF8F3}
+.home .content > ul a::after{border-color:var(--brass-deep)}
+
+/* inner pages */
+.margin-note{background:#fff;border:1px solid var(--rule);border-top:3px solid var(--brass-deep);border-radius:0 0 8px 8px;padding:1rem 1.1rem}
+.content h2{border-top:0;padding-top:0}
+.content h2::before{content:"";display:block;width:2.6rem;height:3px;background:var(--brass-deep);margin-bottom:.9rem}
+.content > blockquote:first-of-type{border-left-color:var(--brass-deep)}
+.content blockquote:not(:first-of-type){border-left-color:var(--brass-deep)}
+.timeline li::before{border-color:var(--brass-deep)}
+.content table{border-radius:8px;overflow:hidden}
+.content th{background:var(--night);color:#fff;border-bottom:0}
+.flow li:last-child{background:var(--night);border-color:var(--night)}
+
+/* footer */
+.site-footer{background:var(--night);border-top:3px solid var(--brass)}
+.site-footer .bar{color:var(--on-night-2)}
+.site-footer a{color:var(--on-night)}
+.site-footer .li-link{color:var(--brass)}
+
+@media (max-width:760px){
+  .hero-in{padding:2.4rem 1rem 2.2rem}
+  .band-in{padding:1.8rem 1rem 1.7rem}
+  .home .page{padding-top:1.6rem}
+}
+@media print{.hero,.band{background:none;color:var(--ink);border-bottom:1px solid #888}.hero h1,.band h1{color:var(--ink)}.hero-tag{color:var(--ink)}.site-footer{background:none}}
+.hero .hero-meta > p:first-child{margin-top:0}
+
+/* ==== Executive theme, pass 2: data-motif hero, numbered contribution cards. Presentation only. ==== */
+.hero{position:relative;overflow:hidden;background-color:var(--night);background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px}
+.hero-in{position:relative;z-index:1;padding-top:4rem;padding-bottom:3.6rem}
+.hero-chart{position:absolute;right:-2%;bottom:0;width:min(62rem,120%);height:78%;z-index:0;pointer-events:none}
+.hero-chart .area{fill:rgba(210,174,104,.07)}
+.hero-chart .line{fill:none;stroke:var(--brass);stroke-width:2;opacity:.55;stroke-dasharray:1600;stroke-dashoffset:0}
+.hero-chart .dot{fill:var(--brass)}
+.hero-mono{position:absolute;right:1.5rem;top:1.4rem;z-index:1;font:600 .8rem/1 var(--sans);color:var(--brass);border:1px solid rgba(210,174,104,.5);border-radius:50%;width:2.6rem;height:2.6rem;display:flex;align-items:center;justify-content:center;letter-spacing:.04em}
+.hero h1{font-size:clamp(2.6rem,1.5rem + 4.4vw,4.6rem);text-wrap:balance}
+@media (prefers-reduced-motion:no-preference){
+  .hero-chart .line{animation:draw 2.2s cubic-bezier(.3,.6,.2,1) .2s both}
+  .hero-chart .area,.hero-chart .dot{animation:fadein .8s ease 1.9s both}
+  .hero h1,.hero-tag,.hero-meta{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+  .hero-tag{animation-delay:.12s}.hero-meta{animation-delay:.24s}
+}
+@keyframes draw{from{stroke-dashoffset:1600}to{stroke-dashoffset:0}}
+@keyframes fadein{from{opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+
+/* story card: the one dark accent below the hero */
+.story-feature{background:var(--night);border:0;border-radius:10px;padding:1.8rem 1.7rem;overflow:hidden}
+.story-feature::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--brass)}
+.story-feature .sf-title{color:#fff;font-size:1.7rem}
+.story-feature .sf-sub{color:var(--on-night-2)}
+.story-feature::after{border-color:var(--brass)}
+.story-feature:hover{background:var(--night-2)}
+
+/* home list as large tiles */
+.home .content > ul{border:0;background:none;display:grid;gap:.8rem;overflow:visible}
+.home .content > ul li{border:1px solid var(--rule);border-radius:10px;background:#fff;transition:border-color .15s,transform .15s}
+.home .content > ul li:last-child{border-bottom:1px solid var(--rule)}
+.home .content > ul li:hover{border-color:var(--brass-deep);transform:translateY(-2px)}
+.home .content > ul a:hover{background:none}
+@media (min-width:761px){.home .content > ul{grid-template-columns:1fr 1fr}.home .page > .content{max-width:60rem}}
+
+/* contributions: each numbered item as a card */
+.item-card{background:#fff;border:1px solid var(--rule);border-radius:10px;padding:1.2rem 1.3rem .6rem;margin:1rem 0}
+.item-card h3{margin:0 0 .5rem;display:flex;gap:.8rem;align-items:flex-start;flex-wrap:wrap}
+.item-card h3 .num{flex:none;display:inline-flex;align-items:center;justify-content:center;width:2.1rem;height:2.1rem;border-radius:50%;background:var(--night);color:var(--brass);font:600 .9rem/1 var(--sans)}
+.item-card h3 .ttl{flex:1 1 12rem}
+.item-card h3 .labels{flex-basis:100%;margin-top:.1rem}
+.item-card ul{margin-top:.4rem}
+@media (max-width:760px){.item-card{padding:1rem 1rem .4rem}.hero-mono{right:1rem;top:1rem}}
+@media print{.hero-chart,.hero-mono{display:none}.item-card{border-color:#888}}
+.hero-chart .dot{display:none}
+@media (max-width:760px){.hero-chart{height:55%;width:160%;right:-30%}.hero-chart .line{opacity:.32}.hero-chart .area{fill:rgba(210,174,104,.045)}}

@@ -149,3 +149,58 @@
     p.replaceWith(ol);
   });
 })();
+
+// 10. Executive theme: show the page's own heading (and, on the home page, its opening lines) in a full-width band. Text unchanged.
+(function () {
+  var header = document.querySelector(".site-header"), main = document.querySelector(".content");
+  if (!header || !main) return;
+  var h1 = main.querySelector(":scope > h1"); if (!h1) return;
+  var home = document.body.classList.contains("home");
+  var sec = document.createElement(home ? "section" : "div"); sec.className = home ? "hero" : "band";
+  var inner = document.createElement("div"); inner.className = home ? "hero-in" : "band-in"; sec.appendChild(inner);
+  inner.appendChild(h1);
+  if (home) {
+    var tag = document.getElementById("hero-tag"); if (tag) inner.appendChild(tag);
+    var meta = document.createElement("div"); meta.className = "hero-meta";
+    var ps = [].filter.call(main.querySelectorAll(":scope > p"), function (p) { return p.textContent.trim(); });
+    if (ps[0] && ps[0].querySelector("strong") && ps[0].textContent.trim() === ps[0].querySelector("strong").textContent.trim()) meta.appendChild(ps.shift());
+    if (ps[0] && /Prepared and owned by Tayyab Shoukat\./.test(ps[0].textContent)) { ps[0].className = "hero-intro"; meta.appendChild(ps[0]); }
+    var li = document.getElementById("li-home"); if (li) meta.appendChild(li);
+    inner.appendChild(meta);
+  } else {
+    var n = main.firstElementChild;
+    if (n && n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" && n.textContent.trim() === n.firstElementChild.textContent.trim()) { n.className = "band-sub"; inner.appendChild(n); }
+  }
+  header.after(sec);
+})();
+
+// 11. Hero decoration: a rising line drawn behind the heading (decorative only, hidden from screen readers).
+(function () {
+  var hero = document.querySelector(".hero"); if (!hero) return;
+  var ns = "http://www.w3.org/2000/svg", svg = document.createElementNS(ns, "svg");
+  svg.setAttribute("class", "hero-chart"); svg.setAttribute("viewBox", "0 0 1000 400"); svg.setAttribute("preserveAspectRatio", "none"); svg.setAttribute("aria-hidden", "true");
+  var pts = [[0,360],[90,330],[170,345],[250,290],[330,305],[420,240],[500,255],[590,190],[670,205],[760,140],[850,120],[930,70],[1000,40]];
+  var d = pts.map(function (p, i) { return (i ? "L" : "M") + p[0] + " " + p[1]; }).join(" ");
+  var area = document.createElementNS(ns, "path"); area.setAttribute("class", "area"); area.setAttribute("d", d + " L1000 400 L0 400 Z");
+  var line = document.createElementNS(ns, "path"); line.setAttribute("class", "line"); line.setAttribute("d", d); line.setAttribute("vector-effect", "non-scaling-stroke");
+  var dot = document.createElementNS(ns, "circle"); dot.setAttribute("class", "dot"); dot.setAttribute("cx", "930"); dot.setAttribute("cy", "70"); dot.setAttribute("r", "5");
+  svg.appendChild(area); svg.appendChild(line); svg.appendChild(dot); hero.insertBefore(svg, hero.firstChild);
+  var mono = document.createElement("span"); mono.className = "hero-mono"; mono.setAttribute("aria-hidden", "true"); mono.textContent = "TS"; hero.appendChild(mono);
+})();
+
+// 12. Contributions: each numbered item ("1. ...") shown as a card with its number in a circle. Words unchanged.
+(function () {
+  if (location.pathname.indexOf("contributions") < 0) return;
+  document.querySelectorAll(".content h3").forEach(function (h) {
+    var t = h.firstChild; if (!t || t.nodeType !== 3) return;
+    var m = t.textContent.match(/^\s*(\d+)\.\s+/); if (!m) return;
+    t.textContent = t.textContent.slice(m[0].length);
+    var num = document.createElement("span"); num.className = "num"; num.textContent = m[1];
+    var sr = document.createElement("span"); sr.className = "sr"; sr.textContent = ". "; num.appendChild(sr);
+    var ttl = document.createElement("span"); ttl.className = "ttl";
+    while (h.firstChild && !(h.firstChild.classList && h.firstChild.classList.contains("labels"))) ttl.appendChild(h.firstChild);
+    h.insertBefore(ttl, h.firstChild); h.insertBefore(num, ttl);
+    var card = document.createElement("div"); card.className = "item-card"; h.before(card); card.appendChild(h);
+    var n = card.nextElementSibling; while (n && !/^H[1-3]$/.test(n.tagName) && n.tagName !== "HR") { var nx = n.nextElementSibling; card.appendChild(n); n = nx; }
+  });
+})();
