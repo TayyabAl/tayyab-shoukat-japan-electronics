@@ -20,6 +20,7 @@ defaults:
       path: ""
     values:
       layout: default
+      image: /assets/img/share-card.png
 
 # Search engines may index the site.
 noindex: false
@@ -39,3 +40,6 @@ nav:
     url: /company-response.html
   - title: Editorial & Privacy Policy
     url: /methodology.html
+# Large link previews on WhatsApp, LinkedIn, Facebook and X.
+twitter:
+  card: summary_large_image
