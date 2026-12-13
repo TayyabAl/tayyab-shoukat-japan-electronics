@@ -12,7 +12,6 @@ social:
 lang: en
 plugins:
   - jekyll-seo-tag
-  - jekyll-sitemap
 
 defaults:
   - scope:
