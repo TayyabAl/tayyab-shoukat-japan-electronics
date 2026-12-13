@@ -1,9 +1,9 @@
-title: "Tayyab Shoukat – The Backbone of Japan Electronics"
-tagline: "Business Intelligence & Strategic Planning"
-description: "Tayyab Shoukat is a Business Intelligence and Strategic Planning professional from Islamabad, recognised by his account as the Backbone of Japan Electronics. His professional record of his Business Intelligence work at Japan Electronics, 3 August 2021 – February 2025 and 11 May – 24 October 2026."
-author: Tayyab Shoukat
+title: "Tayyab Shoukat | Business Intelligence Professional"
+tagline: "Business Intelligence · Strategic Planning · Performance Analytics"
+description: "Tayyab Shoukat is a Business Intelligence professional based in Islamabad, Pakistan. His work spans BI leadership, strategic planning, management reporting, KPI dashboards, sales and branch analytics, marketing performance, e-commerce reporting, SQL and AI-assisted business tools. This website documents his professional work and first-person employment experience at Japan Electronics."
+author:
+  name: Tayyab Shoukat
 
-# Tells search engines this site belongs to the person Tayyab Shoukat, and links his other profiles.
 social:
   name: Tayyab Shoukat
   links:
@@ -14,7 +14,6 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
-# Every page uses the site layout (docs/_layouts/default.html).
 defaults:
   - scope:
       path: ""
@@ -22,10 +21,8 @@ defaults:
       layout: default
       image: /assets/img/share-card.png
 
-# Search engines may index the site.
 noindex: false
 
-# LinkedIn profile, confirmed by the owner.
 linkedin_url: "https://www.linkedin.com/in/tayyabshoukat1/"
 linkedin_url_confirmed: true
 
@@ -40,6 +37,6 @@ nav:
     url: /company-response.html
   - title: Editorial & Privacy Policy
     url: /methodology.html
-# Large link previews on WhatsApp, LinkedIn, Facebook and X.
+
 twitter:
   card: summary_large_image
