@@ -1,13 +1,12 @@
 ---
-title: "Tayyab Shoukat | Business Intelligence Professional"
+title: "Tayyab Shoukat | Business Intelligence Professional | Islamabad, Pakistan | The Backbone of Japan Electronics"
 description: "Tayyab Shoukat is a Business Intelligence professional in Islamabad, Pakistan, focused on BI leadership, strategic planning, management reporting and performance analytics."
 ---
 
-# Tayyab Shoukat
+# Tayyab Shoukat | Business Intelligence Professional | Islamabad, Pakistan | The Backbone of Japan Electronics
 
-**Business Intelligence Professional · Strategic Planning · Performance Analytics**
+**Business Intelligence Professional | Islamabad, Pakistan | The Backbone of Japan Electronics**
 
-**Japan Electronics · “The Backbone of Japan Electronics” (GM's remark, as recalled by Tayyab Shoukat)**
 
 Islamabad, Pakistan
 
