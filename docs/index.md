@@ -7,6 +7,8 @@ description: "Tayyab Shoukat is a Business Intelligence professional in Islamaba
 
 **Business Intelligence Professional · Strategic Planning · Performance Analytics**
 
+**Japan Electronics · “The Backbone of Japan Electronics” (GM's remark, as recalled by Tayyab Shoukat)**
+
 Islamabad, Pakistan
 
 I work at the intersection of business intelligence, strategic planning and operational performance. My professional work includes management reporting, KPI and MIS dashboards, target-setting frameworks, sales and branch analytics, inventory intelligence, marketing performance, e-commerce reporting, SQL-based analysis and AI-assisted business tools.
@@ -15,6 +17,7 @@ I work at the intersection of business intelligence, strategic planning and oper
 
 **Professional record:** This website documents my Business Intelligence work and first-person employment experience at Japan Electronics. It distinguishes personal recollection, the company's written response, disputed matters and items awaiting documentary verification.
 
+- [Tayyab Shoukat at Japan Electronics](japan-electronics/)
 - [Professional contributions](contributions/)
 - [Employee experience (first-person account)](experience/)
 - [Company's right of reply](company-response)
