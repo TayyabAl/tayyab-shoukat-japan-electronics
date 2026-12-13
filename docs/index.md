@@ -1,15 +1,23 @@
 ---
+title: "Tayyab Shoukat | Business Intelligence Professional"
+description: "Tayyab Shoukat is a Business Intelligence professional in Islamabad, Pakistan, focused on BI leadership, strategic planning, management reporting and performance analytics."
 ---
 
-# Tayyab Shoukat – Japan Electronics
+# Tayyab Shoukat
 
-**Business Intelligence at Japan Electronics · 3 August 2021 – February 2025 and 11 May – 24 October 2026**
+**Business Intelligence Professional · Strategic Planning · Performance Analytics**
 
-A first-person, evidence-based record. Prepared and owned by Tayyab Shoukat.
+Islamabad, Pakistan
+
+I work at the intersection of business intelligence, strategic planning and operational performance. My professional work includes management reporting, KPI and MIS dashboards, target-setting frameworks, sales and branch analytics, inventory intelligence, marketing performance, e-commerce reporting, SQL-based analysis and AI-assisted business tools.
+
+**Official LinkedIn profile:** [Tayyab Shoukat](https://www.linkedin.com/in/tayyabshoukat1/)
+
+**Professional record:** This website documents my Business Intelligence work and first-person employment experience at Japan Electronics. It distinguishes personal recollection, the company's written response, disputed matters and items awaiting documentary verification.
 
 - [Professional contributions](contributions/)
 - [Employee experience (first-person account)](experience/)
 - [Company's right of reply](company-response)
 - [Editorial & privacy policy](methodology)
 
-Every personal statement on this site is labelled **My recollection**, **Company's written response**, **Disputed** or **Awaiting documentary verification**. Allegations are my account, not established findings. Professional contributions are marked **Pending documentary verification** until confirmed.
+All professional contributions remain labelled **Pending documentary verification** until confirmed. Statements about other people or the company are my account and opinion, not established findings.
