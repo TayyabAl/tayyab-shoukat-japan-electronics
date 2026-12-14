@@ -7,12 +7,17 @@
   {% seo %}
   {%- if page.url == '/' %}
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Tayyab Shoukat","url":"{{ '/' | absolute_url }}","description":"Business Intelligence and Strategic Planning professional based in Islamabad, Pakistan; recognised, by his account, as the Backbone of Japan Electronics.","homeLocation":{"@type":"Place","name":"Islamabad, Pakistan"},"knowsAbout":["Business Intelligence","Strategic Planning","Business Planning","Sales Target Intelligence","Performance Analytics","Management Insights","Digital Tool Development"],"sameAs":["https://github.com/TayyabAl"{% if site.linkedin_url_confirmed and site.linkedin_url != "" %},"{{ site.linkedin_url }}"{% endif %}]}
+  {"@context":"https://schema.org","@type":"Person","name":"Tayyab Shoukat","url":"{{ '/' | absolute_url }}","description":"Business Intelligence and Strategic Planning professional based in Islamabad, Pakistan; described in his first-person account as the Backbone of Japan Electronics.","homeLocation":{"@type":"Place","name":"Islamabad, Pakistan"},"knowsAbout":["Business Intelligence","Strategic Planning","Business Planning","Sales Target Intelligence","Performance Analytics","Management Insights","Digital Tool Development"],"sameAs":["https://github.com/TayyabAl"{% if site.linkedin_url_confirmed and site.linkedin_url != "" %},"{{ site.linkedin_url }}"{% endif %}],"subjectOf":"{{ '/japan-electronics/' | absolute_url }}"}
+  </script>
+  {%- endif %}
+  {%- if page.url == '/japan-electronics/' %}
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ProfilePage","name":"Tayyab Shoukat at Japan Electronics","url":"{{ page.url | absolute_url }}","description":"A first-person professional record of Tayyab Shoukat's Business Intelligence, strategic planning, management reporting and performance analytics work associated with Japan Electronics.","mainEntity":{"@type":"Person","name":"Tayyab Shoukat","url":"{{ '/' | absolute_url }}","jobTitle":"Business Intelligence Professional","homeLocation":{"@type":"Place","name":"Islamabad, Pakistan"},"sameAs":["https://github.com/TayyabAl"{% if site.linkedin_url_confirmed and site.linkedin_url != "" %},"{{ site.linkedin_url }}"{% endif %}]},"mentions":{"@type":"Organization","name":"Japan Electronics"}}
   </script>
   {%- endif %}
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 </head>
-{%- assign is_home = false -%}{%- if page.url == '/' -%}{%- assign is_home = true -%}{%- endif -%}
+{%- assign is_home = false -%}{%- if page.url == '/' -%}{%- assign is_home = true -%}{%- endif %}
 <body{% if is_home %} class="home"{% endif %}>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
