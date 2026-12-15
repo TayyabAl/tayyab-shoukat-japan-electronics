@@ -6,7 +6,7 @@ title: Professional Contributions
 
 > Every item and figure on this page is **Pending documentary verification** until the owner confirms it.
 
-**Japan Electronics, Islamabad · Business Intelligence · 3 August 2021 – February 2025 and 11 May 2026 – 24 October 2026**
+**Japan Electronics, Islamabad · Business Intelligence · 15 August 2021 – February 2025 and 11 May 2026 – 24 October 2026**
 
 This page lists my Business Intelligence work across both periods at Japan Electronics as one record.
 
