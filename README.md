@@ -2,7 +2,7 @@
 
 Prepared and owned by **Tayyab Shoukat**.
 
-This repository is a first-person, evidence-based record of my work at **Japan Electronics** (Islamabad, Pakistan) in Business Intelligence, in two periods: **3 August 2021 – February 2025** and **11 May 2026 – 24 October 2026**. It has two parts:
+This repository is a first-person, evidence-based record of my work at **Japan Electronics** (Islamabad, Pakistan) in Business Intelligence, in two periods: **15 August 2021 – February 2025** and **11 May 2026 – 24 October 2026**. It has two parts:
 
 1. **Professional contributions:** the business intelligence, planning and reporting work I carried out during these periods.
 2. **Employee experience:** my own account of my employment. It is clearly labelled so readers can tell documented facts from personal recollection and from matters that are disputed or still awaiting evidence.
