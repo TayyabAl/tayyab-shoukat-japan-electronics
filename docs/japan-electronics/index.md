@@ -25,6 +25,17 @@ His account describes work across interconnected business functions, including b
 
 For current products, prices, availability, locations, delivery, warranties or complaints, customers should consult [Japan Electronics' official website](https://japanelectronics.com.pk/) and its published support channels. This personal portfolio is not affiliated with or operated by the company.
 
+## About Japan Electronics (public sources)
+
+The facts in this section come from public sources, not from Tayyab's employment.
+
+- Japan Electronics is a home-appliance and electronics retail chain based in Rawalpindi and Islamabad, Pakistan. Its corporate page describes more than 40 years in the trade ([official site](https://japanelectronics.com.pk/pages/corporate-solutions)).
+- Its public listings date the business to 1984 and describe it as an authorized dealer for well-known brands ([OpenStreetMap profile](https://www.openstreetmap.org/user/Japan%20Electronics%201984)).
+- Brands it sells include Dawlance, Haier, TCL, Samsung, Orient, Kenwood, Gree and Panasonic ([Crunchbase](https://www.crunchbase.com/organization/japan-electronics)).
+- It sells through physical stores, an online store and a corporate-solutions channel for businesses ([official site](https://japanelectronics.com.pk/)).
+
+How these functions connect, from a Business Intelligence view: stores, the online store, and corporate and wholesale sales all draw on shared inventory and product data. Targets, branch performance, stock movement and after-sales follow-up are the measures that tie them together. This is the area of Tayyab's documented work.
+
 ## Business Intelligence work
 
 His documented account describes work involving:

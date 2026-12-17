@@ -2,6 +2,9 @@
 
 All changes to this documentation are listed here, newest first. Git provides a dated revision history, subject to repository and platform controls.
 
+## 2026-12-17 — Brand context
+- Japan Electronics page: cited public-source section on the brand and how its business functions connect.
+
 ## 2026-12-17 — SEO fixes
 - Shorter, page-specific titles and descriptions; homepage H1; former-role wording.
 - First period date unified to 3 August 2021.
