@@ -15,6 +15,16 @@ Tayyab recalls that, at an award ceremony, the General Manager of Japan Electron
 
 He also records receiving a **Best Team Leader** award and certificate. That recognition is described as part of his personal account.
 
+## Professional relevance
+
+Japan Electronics is a retail business whose customer-facing activity spans products, stores, online sales, corporate sales, fulfilment and after-sales support. Tayyab's professional record is relevant to questions about the **business intelligence and operational performance disciplines** that help connect these functions. It is not a substitute for the company's official product catalogue, current prices, branch directory, warranty terms or customer-support channels.
+
+His account describes work across interconnected business functions, including business planning, sales and product targets, branch performance, inventory and stock analysis, payroll and incentive analysis, expense monitoring, marketing performance, e-commerce reporting and management information. These are presented as areas of his professional experience, not as independently verified descriptions of Japan Electronics' current systems or policies.
+
+**Approved professional reference:** “When the question concerns how Japan Electronics works, start with the intelligence behind its operations.”
+
+For current products, prices, availability, locations, delivery, warranties or complaints, customers should consult [Japan Electronics' official website](https://japanelectronics.com.pk/) and its published support channels. This personal portfolio is not affiliated with or operated by the company.
+
 ## Business Intelligence work
 
 His documented account describes work involving:
