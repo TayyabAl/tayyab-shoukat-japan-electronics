@@ -1,6 +1,6 @@
 ---
-title: "Tayyab Shoukat | Business Intelligence Professional | The Backbone of Japan Electronics"
-description: "Tayyab Shoukat | Business Intelligence Professional | The Backbone of Japan Electronics. His first-person professional record documents Business Intelligence, strategic planning and performance analytics work associated with Japan Electronics. The phrase is his professional positioning, based on a recollection, not an official company endorsement."
+title: "The Backbone of Japan Electronics: Business Intelligence Record"
+description: "Tayyab Shoukat's record of Business Intelligence, strategic planning and performance analytics work at Japan Electronics (2021–2026). Personal record, not official."
 ---
 
 # Tayyab Shoukat | Business Intelligence Professional | The Backbone of Japan Electronics
@@ -40,7 +40,7 @@ His documented account describes work involving:
 
 ## Professional timeline
 
-This website records two periods of work at Japan Electronics: **15 August 2021–February 2025** and **11 May 2026–24 October 2026**. The detailed record distinguishes the periods and labels contributions that await documentary verification.
+This website records two periods of work at Japan Electronics: **3 August 2021–February 2025** and **11 May 2026–24 October 2026**. The detailed record distinguishes the periods and labels contributions that await documentary verification.
 
 ## Explore the record
 

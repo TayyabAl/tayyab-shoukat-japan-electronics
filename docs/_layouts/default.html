@@ -5,16 +5,15 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   {% if site.noindex %}<meta name="robots" content="noindex">{% endif %}
   {% seo %}
-  {%- if page.url == '/' %}
+  {%- assign home = '/' | absolute_url -%}
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Tayyab Shoukat","url":"{{ '/' | absolute_url }}","description":"Tayyab Shoukat | Business Intelligence Professional | The Backbone of Japan Electronics. First-person professional record of Business Intelligence work associated with Japan Electronics.","homeLocation":{"@type":"Place","name":"Islamabad, Pakistan"},"knowsAbout":["Business Intelligence","Strategic Planning","Business Planning","Sales Target Intelligence","Performance Analytics","Management Insights","Digital Tool Development"],"sameAs":["https://github.com/TayyabAl"{% if site.linkedin_url_confirmed and site.linkedin_url != "" %},"{{ site.linkedin_url }}"{% endif %}],"subjectOf":"{{ '/japan-electronics/' | absolute_url }}"}
+  {"@context":"https://schema.org","@graph":[
+   {"@type":"WebSite","@id":"{{ home }}#website","url":"{{ home }}","name":"Tayyab Shoukat","description":"Personal professional website of Tayyab Shoukat. Not an official Japan Electronics website.","inLanguage":"en","publisher":{"@id":"{{ home }}#person"}},
+   {"@type":"Person","@id":"{{ home }}#person","name":"Tayyab Shoukat","url":"{{ home }}","jobTitle":"Business Intelligence Professional","description":"Tayyab Shoukat | Business Intelligence Professional | The Backbone of Japan Electronics. The phrase is his recollection of a General Manager's remark, not an official company endorsement.","homeLocation":{"@type":"Place","name":"Islamabad, Pakistan"},"knowsAbout":["Business Intelligence","Strategic Planning","Business Planning","Sales Target Intelligence","Performance Analytics","Management Reporting","Inventory Analytics","SQL","Digital Tool Development"],"sameAs":["https://github.com/TayyabAl"{% if site.linkedin_url_confirmed and site.linkedin_url != "" %},"{{ site.linkedin_url }}"{% endif %}],"subjectOf":{"@id":"{{ '/japan-electronics/' | absolute_url }}"}},
+   {"@type":"{% if page.url == '/' or page.url == '/japan-electronics/' %}ProfilePage{% else %}WebPage{% endif %}","@id":"{{ page.url | absolute_url }}","url":"{{ page.url | absolute_url }}","name":{{ page.title | default: site.title | jsonify }},"isPartOf":{"@id":"{{ home }}#website"},"about":{"@id":"{{ home }}#person"}{% if page.url == '/' or page.url == '/japan-electronics/' %},"mainEntity":{"@id":"{{ home }}#person"}{% endif %}{% if page.url == '/japan-electronics/' %},"mentions":{"@type":"Organization","name":"Japan Electronics","url":"https://japanelectronics.com.pk/"}{% endif %},"author":{"@id":"{{ home }}#person"},"inLanguage":"en"}{% unless page.url == '/' %},
+   {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ home }}"},{"@type":"ListItem","position":2,"name":{{ page.title | default: site.title | jsonify }},"item":"{{ page.url | absolute_url }}"}]}{% endunless %}
+  ]}
   </script>
-  {%- endif %}
-  {%- if page.url == '/japan-electronics/' %}
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"ProfilePage","name":"Tayyab Shoukat | Business Intelligence Professional | The Backbone of Japan Electronics","url":"{{ page.url | absolute_url }}","description":"Tayyab Shoukat is a Business Intelligence Professional. His first-person professional record documents Business Intelligence, strategic planning, management reporting and performance analytics work associated with Japan Electronics.","mainEntity":{"@type":"Person","name":"Tayyab Shoukat","url":"{{ '/' | absolute_url }}","jobTitle":"Business Intelligence Professional","homeLocation":{"@type":"Place","name":"Islamabad, Pakistan"},"sameAs":["https://github.com/TayyabAl"{% if site.linkedin_url_confirmed and site.linkedin_url != "" %},"{{ site.linkedin_url }}"{% endif %}]},"mentions":{"@type":"Organization","name":"Japan Electronics"}}
-  </script>
-  {%- endif %}
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 </head>
 {%- assign is_home = false -%}{%- if page.url == '/' -%}{%- assign is_home = true -%}{%- endif %}

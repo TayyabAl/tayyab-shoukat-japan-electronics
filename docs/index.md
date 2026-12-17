@@ -1,14 +1,13 @@
 ---
-title: "Tayyab Shoukat | Business Intelligence Professional | The Backbone of Japan Electronics"
-description: "Tayyab Shoukat | Business Intelligence Professional | The Backbone of Japan Electronics. A first-person professional record of Business Intelligence, strategic planning and performance analytics work associated with Japan Electronics. The phrase is his professional positioning, based on a recollection, not an official company endorsement."
+description: "Tayyab Shoukat, Business Intelligence Professional in Islamabad. Former BI and strategic planning lead at Japan Electronics, recalled by its GM as its backbone."
 ---
 
-## Tayyab Shoukat | Business Intelligence Professional | The Backbone of Japan Electronics
+# Tayyab Shoukat | Business Intelligence Professional | The Backbone of Japan Electronics
 
 **Business Intelligence Professional · Strategic Planning · Performance Analytics**
 
 
-Islamabad, Pakistan
+Islamabad, Pakistan · Formerly Business Intelligence & Strategic Planning, Japan Electronics (3 August 2021 – February 2025; 11 May – 24 October 2026)
 
 I work at the intersection of business intelligence, strategic planning and operational performance. My professional work includes management reporting, KPI and MIS dashboards, target-setting frameworks, sales and branch analytics, inventory intelligence, marketing performance, e-commerce reporting, SQL-based analysis and AI-assisted business tools.
 
