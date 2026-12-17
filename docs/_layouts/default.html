@@ -40,13 +40,13 @@
     {%- endunless %}
     <main id="main" class="content">
       {%- if is_home %}
-      <a id="hero-tag" class="hero-tag" href="{{ '/story/' | relative_url }}">The Backbone of Japan Electronics</a>
+      <a id="hero-tag" class="hero-tag" href="{{ '/japan-electronics/' | relative_url }}">The Backbone of Japan Electronics</a>
       {%- endif %}
       {{ content }}
       {%- if is_home %}
-      <a id="story-feature" class="story-feature" href="{{ '/story/' | relative_url }}">
-        <span class="sf-title">The Story Behind the Backbone</span>
-        <span class="sf-sub">The Man Behind the Insights: A Story of Loyalty, Intelligence, Leadership and an Unfinished Journey</span>
+      <a id="story-feature" class="story-feature" href="{{ '/japan-electronics/' | relative_url }}">
+        <span class="sf-title">Why the Backbone of Japan Electronics</span>
+        <span class="sf-sub">The Man Behind the Insights: Business Intelligence, Strategic Planning and Performance Analytics</span>
       </a>
       {%- if site.linkedin_url_confirmed and site.linkedin_url != "" %}
       <div id="li-home">

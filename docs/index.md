@@ -14,11 +14,10 @@ I work at the intersection of business intelligence, strategic planning and oper
 
 **Official LinkedIn profile:** [Tayyab Shoukat](https://www.linkedin.com/in/tayyabshoukat1/)
 
-**Professional record:** This website documents my Business Intelligence work and first-person employment experience at Japan Electronics. It distinguishes personal recollection, the company's written response, disputed matters and items awaiting documentary verification.
+**Professional record:** This website documents my Business Intelligence work at Japan Electronics. Items awaiting documentary verification are labelled as such.
 
 - [Tayyab Shoukat at Japan Electronics](japan-electronics/)
 - [Professional contributions](contributions/)
-- [Employee experience (first-person account)](experience/)
 - [Company's right of reply](company-response)
 - [Editorial & privacy policy](methodology)
 

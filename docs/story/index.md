@@ -1,4 +1,6 @@
 ---
+# HIDDEN 2026-12-17: not built or published until Tayyab approves. To unhide, delete the next line.
+published: false
 title: "Tayyab Shoukat – The Backbone of Japan Electronics"
 description: "Tayyab Shoukat's first-person story of his Business Intelligence, strategic planning, market research and competitor analysis work at Japan Electronics, the General Manager's \"Backbone of Japan Electronics\" remark as he recalls it, and an unfinished journey."
 ---

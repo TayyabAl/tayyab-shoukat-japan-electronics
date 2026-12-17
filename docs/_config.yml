@@ -30,8 +30,9 @@ nav:
     url: /
   - title: Professional Contributions
     url: /contributions/
-  - title: Employee Experience
-    url: /experience/
+  # Hidden 2026-12-17 until approval:
+  # - title: Employee Experience
+  #   url: /experience/
   - title: Company's Right of Reply
     url: /company-response.html
   - title: Editorial & Privacy Policy

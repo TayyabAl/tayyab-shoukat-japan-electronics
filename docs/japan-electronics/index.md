@@ -45,8 +45,6 @@ This website records two periods of work at Japan Electronics: **15 August 2021â
 ## Explore the record
 
 - [Professional contributions](../contributions/)
-- [Employee experience: 11 Mayâ€“24 October 2026](../experience/)
-- [First-person story: The Backbone of Japan Electronics](../story/)
 - [Company's right of reply](../company-response)
 - [Editorial and privacy policy](../methodology)
 
